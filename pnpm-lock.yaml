@@ -18,7 +18,7 @@ importers:
         specifier: ^5.2.1
         version: 5.2.1(supports-color@8.1.1)
       glob:
-        specifier: ^14.0.2
+        specifier: ^14.0.6
         version: 14.0.6
       ts-node:
         specifier: ^10.9.1
